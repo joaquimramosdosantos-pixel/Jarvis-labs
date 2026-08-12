@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-synthesis: none;
+  --font-inter: Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  border-color: #1d2939;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 15% -10%, rgba(34, 211, 238, 0.12), transparent 34rem), #05070d;
+  color: #f8fafc;
+}
+
+::selection {
+  background: rgba(103, 232, 249, 0.25);
+}
+
+@layer components {
+  .surface {
+    @apply rounded-2xl border border-slate-800/90 bg-slate-950/60 shadow-glow backdrop-blur;
+  }
+
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300 focus-visible:ring-offset-2 focus-visible:ring-offset-ink;
+  }
+}

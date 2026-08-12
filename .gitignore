@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.turbo/
+coverage/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.vercel/
+.codex/
+.DS_Store
+Thumbs.db
+*.log
+.pnpm-debug.log*
