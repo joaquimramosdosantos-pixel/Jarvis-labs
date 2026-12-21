@@ -173,6 +173,7 @@ export default async function CrmDashboard({
               ['oportunidades', 'Oportunidades'],
               ['pipeline', 'Pipeline'],
               ['atividades', 'Atividades'],
+              ['demonstracao-governada', 'Demonstração governada'],
             ].map(([path, label]) => (
               <Link
                 key={path}

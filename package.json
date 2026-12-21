@@ -17,7 +17,8 @@
     "staging:preflight": "node scripts/check-staging-target.mjs",
     "test": "turbo run test",
     "typecheck": "turbo run typecheck",
-    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test && pnpm build"
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test && pnpm build",
+    "staging:governance": "node scripts/check-governance-staging.mjs"
   },
   "devDependencies": {
     "prettier": "3.9.6",
@@ -27,7 +28,18 @@
     "overrides": {
       "nanoid": "3.3.18",
       "postcss": "8.5.25",
-      "sharp": "0.35.3"
+      "sharp": "0.35.6",
+      "js-yaml@^4.0.0": "4.3.3",
+      "brace-expansion@^1.0.0": "1.1.22",
+      "brace-expansion@^5.0.0": "5.1.6",
+      "source-map-js@^1.0.0": "1.3.0",
+      "postcss-selector-parser@^6.0.0": "6.1.6",
+      "semver@^6.0.0": "6.3.2",
+      "semver@^7.0.0": "7.8.6",
+      "cross-spawn@^7.0.0": "7.1.2",
+      "tinypool@^2.0.0": "2.2.0",
+      "vite@^7.0.0": "7.3.8",
+      "minimatch@^10.0.0": "11.0.20"
     }
   }
 }

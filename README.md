@@ -62,6 +62,7 @@ pnpm secrets:check
 3. Cadastre a URL `/auth/callback` de Preview e Produção no Supabase.
 4. Rode a migration no banco antes de promover o front-end.
 5. Revise o CI e faça o deploy somente após aprovação manual do Carlos.
+6. Para criar staging separado e Preview pelo celular, siga o [roteiro seguro de Supabase staging e deploy](docs/SUPABASE_STAGING_DEPLOY_MOBILE.md).
 
 ## Estrutura
 

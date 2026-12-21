@@ -81,6 +81,12 @@ export default async function OrganizationLayout({
             </Link>
             <Link
               className="focus-ring rounded-lg px-3 py-2.5 text-slate-300 hover:bg-slate-900 hover:text-white"
+              href={`/app/${slug}/crm/demonstracao-governada`}
+            >
+              Demonstração governada
+            </Link>
+            <Link
+              className="focus-ring rounded-lg px-3 py-2.5 text-slate-300 hover:bg-slate-900 hover:text-white"
               href={`/app/${slug}/crm/contatos`}
             >
               Contatos
